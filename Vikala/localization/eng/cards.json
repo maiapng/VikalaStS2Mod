@@ -1,0 +1,14 @@
+{
+  "VIKALA-DEFEND_VIKALA.description": "Gain {Block:diff()} [gold]Block[/gold].",
+  "VIKALA-DEFEND_VIKALA.title": "Defend",
+  "VIKALA-STRIKE_VIKALA.description": "Deal {Damage:diff()} damage.",
+  "VIKALA-STRIKE_VIKALA.title": "Strike",
+  "VIKALA-DREAM_COME_TRUE.description": "Dream 1.",
+  "VIKALA-DREAM_COME_TRUE.title": "Dream Come True",
+  "VIKALA-BOMB.description": "Deal {Damage:diff()} damage to all enemies.",
+  "VIKALA-BOMB.title": "Bomb",
+  "VIKALA-BALL.description": "Deal {Damage:diff()} damage.",
+  "VIKALA-BALL.title": "Ball",
+  "VIKALA-CANNONBALL.description": "Deal {Damage:diff()} damage.",
+  "VIKALA-CANNONBALL.title": "Cannonball"
+}
