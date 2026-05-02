@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://bql4hbhbmqhas"]
+
+[ext_resource type="SpriteFrames" path="res://vikala.sprite_frames.res" id="1_25ypa"]
+
+[node name="VikalaCharVisuals" type="Node2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = ExtResource("1_25ypa")
+animation = &"gif"
+frame_progress = 0.61569005

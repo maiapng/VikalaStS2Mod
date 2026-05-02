@@ -7,11 +7,14 @@ using Vikala.VikalaCode.Cards;
 
 namespace Vikala.VikalaCode.Cards.Dreams;
 
-public class Cannonball() : VikalaCard(0,
-    CardType.Attack, CardRarity.Basic,
-    TargetType.Self)
+public class Cannonball() : VikalaCard(1,
+    CardType.Attack, CardRarity.Token,
+    TargetType.AnyEnemy)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(6, ValueProp.Move)];
+    protected override HashSet<CardTag> CanonicalTags => [VikalaCard.Dream];
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Ethereal];
+
 
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,
@@ -22,6 +25,6 @@ public class Cannonball() : VikalaCard(0,
 
     protected override void OnUpgrade()
     {
-        DynamicVars.Damage.UpgradeValueBy(3m);
+        DynamicVars.Damage.UpgradeValueBy(3);
     }
 }

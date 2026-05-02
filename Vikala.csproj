@@ -61,6 +61,7 @@
     </ItemGroup>
 
     <ItemGroup>
+        <Folder Include="VikalaCode\Cards\Common\" />
         <Folder Include="Vikala\images\card_portraits\big\"/>
         <Folder Include="Vikala\images\powers\big\"/>
         <Folder Include="Vikala\images\relics\big\"/>

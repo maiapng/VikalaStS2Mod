@@ -23,12 +23,14 @@ public class DreamComeTrue() : VikalaCard(1,
         CardPlay play)
     {
         var cardList = Owner.Character.CardPool.AllCards.Where(card => card.Tags.Contains(VikalaCard.Dream));
-        var card = CardFactory.GetDistinctForCombat(Owner, cardList, 1, Rng.Chaotic);
-        await CardPileCmd.AddGeneratedCardsToCombat(card, PileType.Hand, true);
+        var card = CardFactory.GetDistinctForCombat(Owner, cardList, 1, Owner.RunState.Rng.CombatCardGeneration).First();
+        if (IsUpgraded) CardCmd.Upgrade(card);
+        card.SetToFreeThisTurn();
+        await CardPileCmd.AddGeneratedCardToCombat(card, PileType.Hand, Owner);
     }
 
     protected override void OnUpgrade()
     {
-
+        
     }
 }

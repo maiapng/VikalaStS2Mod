@@ -1,6 +1,8 @@
+using BaseLib.Utils.NodeFactories;
 using Godot;
 using HarmonyLib;
 using MegaCrit.Sts2.Core.Modding;
+using MegaCrit.Sts2.Core.Nodes.Combat;
 
 namespace Vikala.VikalaCode;
 
@@ -18,5 +20,6 @@ public partial class MainFile : Node
         Harmony harmony = new(ModId);
 
         harmony.PatchAll();
+        NodeFactory<NCreatureVisuals>.CreateFromScene("Vikala/images/Scenes/vikala_char_visuals.tscn");
     }
 }

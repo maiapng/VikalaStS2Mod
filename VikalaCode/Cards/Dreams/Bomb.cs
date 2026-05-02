@@ -8,11 +8,13 @@ using Vikala.VikalaCode.Cards;
 namespace Vikala.VikalaCode.Cards.Dreams;
 
 
-public class Bomb() : VikalaCard(0, CardType.Attack,
+public class Bomb() : VikalaCard(1, CardType.Attack,
     CardRarity.Token, TargetType.AllEnemies)
 {
-    protected override HashSet<CardTag> CanonicalTags => [VikalaCard.Dream];
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(4, ValueProp.Move)];
+    protected override HashSet<CardTag> CanonicalTags => [VikalaCard.Dream];
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Ethereal];
+
 
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,
@@ -23,6 +25,6 @@ public class Bomb() : VikalaCard(0, CardType.Attack,
 
     protected override void OnUpgrade()
     {
-        DynamicVars.Damage.UpgradeValueBy(2m);
+        DynamicVars.Damage.UpgradeValueBy(2);
     }
 }
