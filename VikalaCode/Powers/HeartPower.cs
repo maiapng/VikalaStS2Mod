@@ -19,7 +19,7 @@ public class HeartPower : VikalaPower
         {
             return amount;
         }
-        Flash();
+        if (amount > 0) Flash();
         SetAmount(Amount - (int)amount);
         if (Amount <= 0)
         {

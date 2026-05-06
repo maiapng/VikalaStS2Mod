@@ -7,12 +7,12 @@ using Vikala.VikalaCode.Cards;
 namespace Vikala.VikalaCode.Cards.Dreams;
 
 
-public class Cheese() : VikalaCard(1, CardType.Skill,
+public class Cheese() : VikalaCard(0, CardType.Skill,
     CardRarity.Token, TargetType.Self)
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new CardsVar(1)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new CardsVar(2)];
     protected override HashSet<CardTag> CanonicalTags => [VikalaCard.Dream];
-    public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Ethereal];
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
 
 
     protected override async Task OnPlay(

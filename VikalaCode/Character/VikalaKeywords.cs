@@ -5,6 +5,6 @@ namespace Vikala.VikalaCode.Character;
 
 public static class VikalaKeywords
 {
-    // [CustomEnum, KeywordProperties(AutoKeywordPosition.Before)]
-    // public static CardKeyword Dream;
+    [CustomEnum, KeywordProperties(AutoKeywordPosition.Before)]
+    public static CardKeyword Dream;
 }

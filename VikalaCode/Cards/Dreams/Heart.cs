@@ -1,4 +1,5 @@
-﻿using BaseLib.Utils;
+﻿using BaseLib.Extensions;
+using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
@@ -9,11 +10,11 @@ using Vikala.VikalaCode.Powers;
 namespace Vikala.VikalaCode.Cards.Dreams;
 
 public class Heart() : VikalaCard(1, CardType.Power,
-    CardRarity.Basic, TargetType.Self)
+    CardRarity.Token, TargetType.Self)
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<HeartPower>(4)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<HeartPower>(7)];
     protected override HashSet<CardTag> CanonicalTags => [VikalaCard.Dream];
-    public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Ethereal];
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
 
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,
@@ -24,6 +25,6 @@ public class Heart() : VikalaCard(1, CardType.Power,
 
     protected override void OnUpgrade()
     {
-
+        DynamicVars.Power<HeartPower>().UpgradeValueBy(2);
     }
 }

@@ -11,9 +11,9 @@ namespace Vikala.VikalaCode.Cards.Dreams;
 public class Bomb() : VikalaCard(1, CardType.Attack,
     CardRarity.Token, TargetType.AllEnemies)
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(4, ValueProp.Move)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(7, ValueProp.Move)];
     protected override HashSet<CardTag> CanonicalTags => [VikalaCard.Dream];
-    public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Ethereal];
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
 
 
     protected override async Task OnPlay(

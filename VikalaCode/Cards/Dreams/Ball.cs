@@ -7,12 +7,12 @@ using Vikala.VikalaCode.Cards;
 
 namespace Vikala.VikalaCode.Cards.Dreams;
 
-public class Ball() : VikalaCard(1, CardType.Attack,
+public class Ball() : VikalaCard(0, CardType.Attack,
     CardRarity.Token, TargetType.AnyEnemy)
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(4, ValueProp.Move)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(6, ValueProp.Move)];
     protected override HashSet<CardTag> CanonicalTags => [VikalaCard.Dream];
-    public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Ethereal];
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
 
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,

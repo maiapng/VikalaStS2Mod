@@ -20,5 +20,7 @@
   "VIKALA-HEART.description": "Prevent the next {HeartPower:diff()} damage.",
   "VIKALA-HEART.title": "Heart",
   "VIKALA-CHEESE.description": "Draw {Cards:diff()} {Cards:plural:card|cards}.",
-  "VIKALA-CHEESE.title": "Cheese"
+  "VIKALA-CHEESE.title": "Cheese",
+  "VIKALA-A_QUICK_NAP.description": "Add 3 [gold]Dreams[/gold] into your draw pile.\nGain {Energy:energyIcons()} next turn.",
+  "VIKALA-A_QUICK_NAP.title": "A Quick Nap"
 }

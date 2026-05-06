@@ -20,6 +20,6 @@ public partial class MainFile : Node
         Harmony harmony = new(ModId);
 
         harmony.PatchAll();
-        NodeFactory<NCreatureVisuals>.CreateFromScene("Vikala/images/Scenes/vikala_char_visuals.tscn");
+        // NodeFactory<NCreatureVisuals>.CreateFromScene("Vikala/images/Scenes/vikala_char_visuals.tscn");
     }
 }
