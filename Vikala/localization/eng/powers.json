@@ -1,5 +1,11 @@
 {
-  "VIKALA-HEART_POWER.description": "",
-  "VIKALA-HEART_POWER.smartDescription": "",
-  "VIKALA-HEART_POWER.title": "HeartPower"
+  "VIKALA-HEART_POWER.description": "Prevent the next {Amount} damage.",
+  "VIKALA-HEART_POWER.smartDescription": "Prevent the next {Amount} damage.",
+  "VIKALA-HEART_POWER.title": "Heart",
+  "VIKALA-HOPEFUL_OUTLOOK_POWER.description": "At the start of your turn, add 1 [gold]Dream[/gold] into your [gold]Hand[/gold].",
+  "VIKALA-HOPEFUL_OUTLOOK_POWER.smartDescription": "At the start of your turn, add 1 [gold]Dream[/gold] into your [gold]Hand[/gold].",
+  "VIKALA-HOPEFUL_OUTLOOK_POWER.title": "Hopeful Outlook",
+  "VIKALA-MOUSE_POWER.description": "",
+  "VIKALA-MOUSE_POWER.smartDescription": "",
+  "VIKALA-MOUSE_POWER.title": "MousePower"
 }

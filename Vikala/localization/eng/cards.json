@@ -3,7 +3,7 @@
   "VIKALA-DEFEND_VIKALA.title": "Defend",
   "VIKALA-STRIKE_VIKALA.description": "Deal {Damage:diff()} damage.",
   "VIKALA-STRIKE_VIKALA.title": "Strike",
-  "VIKALA-DREAM_COME_TRUE.description": "Add a [gold]{IfUpgraded:show:Dream+|Dream}[/gold] to your hand. It's free to play this turn.",
+  "VIKALA-DREAM_COME_TRUE.description": "Add a [gold]{IfUpgraded:show:Dream+|Dream}[/gold] to your hand.",
   "VIKALA-DREAM_COME_TRUE.title": "Dream Come True",
   "VIKALA-BOMB.description": "Deal {Damage:diff()} damage to all enemies.",
   "VIKALA-BOMB.title": "Bomb",
@@ -11,9 +11,9 @@
   "VIKALA-BALL.title": "Ball",
   "VIKALA-CANNONBALL.description": "Deal {Damage:diff()} damage.",
   "VIKALA-CANNONBALL.title": "Cannonball",
-  "VIKALA-SPIKE_BALL.description": "Deal {Damage:diff()} damage {Repeat:diff()} times.",
+  "VIKALA-SPIKE_BALL.description": "Deal {Damage:diff()} damage {Repeat:diff()} times.\nApply {VulnerablePower:diff()} [gold]Vulnerable[/gold].",
   "VIKALA-SPIKE_BALL.title": "Spike Ball",
-  "VIKALA-SMOKE_BOMB.description": "Gain {Block:diff()} [gold]Block[/gold].",
+  "VIKALA-SMOKE_BOMB.description": "Gain {Block:diff()} [gold]Block[/gold].\nApply {WeakPower:diff()} [gold]Weak[/gold] to ALL enemies.",
   "VIKALA-SMOKE_BOMB.title": "Smoke Bomb",
   "VIKALA-STAR.description": "Deal {Damage:diff()} damage to a random enemy {Repeat:diff()} times.",
   "VIKALA-STAR.title": "Star",
@@ -22,5 +22,9 @@
   "VIKALA-CHEESE.description": "Draw {Cards:diff()} {Cards:plural:card|cards}.",
   "VIKALA-CHEESE.title": "Cheese",
   "VIKALA-A_QUICK_NAP.description": "Add 3 [gold]Dreams[/gold] into your draw pile.\nGain {Energy:energyIcons()} next turn.",
-  "VIKALA-A_QUICK_NAP.title": "A Quick Nap"
+  "VIKALA-A_QUICK_NAP.title": "A Quick Nap",
+  "VIKALA-HOPEFUL_OUTLOOK.description": "At the start of your turn, add 1 [gold]Dream[/gold] into your [gold]Hand[/gold].",
+  "VIKALA-HOPEFUL_OUTLOOK.title": "Hopeful Outlook",
+  "VIKALA-MICE_MARCH.description": "",
+  "VIKALA-MICE_MARCH.title": "MiceMarch"
 }

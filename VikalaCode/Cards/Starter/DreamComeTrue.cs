@@ -13,7 +13,7 @@ using Vikala.VikalaCode.Character;
 
 namespace Vikala.VikalaCode.Cards.Starter;
 
-public class DreamComeTrue() : VikalaCard(1,
+public class DreamComeTrue() : VikalaCard(0,
     CardType.Attack, CardRarity.Basic,
     TargetType.Self)
 {
@@ -26,11 +26,11 @@ public class DreamComeTrue() : VikalaCard(1,
         var card = Dreaming.GetDream(Owner);
         if (IsUpgraded) CardCmd.Upgrade(card);
         await CardPileCmd.AddGeneratedCardToCombat(card, PileType.Hand, Owner);
-        await CommonActions.CardBlock(this, play);
+        // await CommonActions.CardBlock(this, play);
     }
 
     protected override void OnUpgrade()
     {
-        DynamicVars.Block.UpgradeValueBy(3);
+        
     }
 }

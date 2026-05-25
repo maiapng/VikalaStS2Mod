@@ -14,7 +14,6 @@ public class Heart() : VikalaCard(1, CardType.Power,
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<HeartPower>(7)];
     protected override HashSet<CardTag> CanonicalTags => [VikalaCard.Dream];
-    public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
 
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,
