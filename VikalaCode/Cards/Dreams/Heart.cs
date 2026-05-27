@@ -9,11 +9,12 @@ using Vikala.VikalaCode.Powers;
 
 namespace Vikala.VikalaCode.Cards.Dreams;
 
-public class Heart() : VikalaCard(1, CardType.Power,
+public class Heart() : VikalaCard(1, CardType.Skill,
     CardRarity.Token, TargetType.Self)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<HeartPower>(7)];
     protected override HashSet<CardTag> CanonicalTags => [VikalaCard.Dream];
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
 
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,

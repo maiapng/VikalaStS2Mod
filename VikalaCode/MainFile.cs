@@ -1,3 +1,4 @@
+using System.Reflection;
 using BaseLib.Utils.NodeFactories;
 using Godot;
 using HarmonyLib;
@@ -18,8 +19,8 @@ public partial class MainFile : Node
     public static void Initialize()
     {
         Harmony harmony = new(ModId);
-
         harmony.PatchAll();
-        // NodeFactory<NCreatureVisuals>.CreateFromScene("Vikala/images/Scenes/vikala_char_visuals.tscn");
+        var assembly = Assembly.GetExecutingAssembly();
+        Godot.Bridge.ScriptManagerBridge.LookupScriptsInAssembly(assembly);
     }
 }

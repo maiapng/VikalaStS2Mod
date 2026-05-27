@@ -21,11 +21,9 @@ public class AQuickNap() : VikalaCard(1, CardType.Skill,
         PlayerChoiceContext choiceContext,
         CardPlay play)
     {
-        for (var i = 0; i < 3; i++)
-        {
-            var card = Dreaming.GetDream(Owner);
-            CardCmd.PreviewCardPileAdd( await CardPileCmd.AddGeneratedCardToCombat(card, PileType.Draw, Owner));
-        }
+        CardCmd.PreviewCardPileAdd(
+            await CardPileCmd.AddGeneratedCardToCombat(Dreaming.GetDream(Owner), PileType.Draw, Owner));
+
         await CommonActions.ApplySelf<EnergyNextTurnPower>(choiceContext, this, DynamicVars.Energy.BaseValue);
     }
 

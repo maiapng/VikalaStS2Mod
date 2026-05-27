@@ -1,0 +1,33 @@
+[gd_scene load_steps=3 format=3 uid="uid://bql4hbhbmqhas"]
+
+[ext_resource type="SpriteFrames" path="res://Vikala/images/char/vikala.sprite_frames.res" id="1_d7hsa"]
+[ext_resource type="Script" uid="uid://bqeys4gg6u7vt" path="res://VikalaScenes/VikalaVisuals.cs" id="1_um8rl"]
+
+[node name="VikalaVisuals" type="Node2D"]
+script = ExtResource("1_um8rl")
+
+[node name="Bounds" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 0
+offset_left = -94.0
+offset_top = -303.0
+offset_right = 97.0
+offset_bottom = -17.0
+
+[node name="Visuals" type="AnimatedSprite2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(1, -150)
+scale = Vector2(0.6, 0.6)
+sprite_frames = ExtResource("1_d7hsa")
+animation = &"gif"
+autoplay = "gif"
+frame_progress = 0.6596611
+
+[node name="IntentPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(-1, -298)
+
+[node name="CenterPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(-2, -154)

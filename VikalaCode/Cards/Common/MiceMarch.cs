@@ -11,13 +11,14 @@ namespace Vikala.VikalaCode.Cards.Common;
 public class MiceMarch() : VikalaCard(1, CardType.Skill,
     CardRarity.Common, TargetType.Self)
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<MousePower>(5)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<FantasyFestivalPower>(1)];
 
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,
         CardPlay play)
     {
-        await CommonActions.ApplySelf<MousePower>(choiceContext, this);
+        await CommonActions.ApplySelf<FantasyFestivalPower>(choiceContext, this);
+        // await CommonActions.ApplySelf<MousePower>(choiceContext, this);
     }
 
     protected override void OnUpgrade()

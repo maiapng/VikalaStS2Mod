@@ -20,12 +20,12 @@ public class HeartPower : VikalaPower
             return amount;
         }
         if (amount > 0) Flash();
+        
         SetAmount(Amount - (int)amount);
-        if (Amount <= 0)
-        {
-            PowerCmd.Remove(this);
-        }
-        return Math.Max(0, amount - Amount);
+        if (Amount > 0)
+            return 0;
+        PowerCmd.Remove(this);
+        return -Amount;
     }
     
 }

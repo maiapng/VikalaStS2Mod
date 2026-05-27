@@ -14,16 +14,17 @@ public class MousePower : VikalaPower
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;
 
-    public override async Task BeforeSideTurnEnd(PlayerChoiceContext choiceContext, CombatSide side, IEnumerable<Creature> participants)
+    public override async Task AfterSideTurnStart(CombatSide side, IReadOnlyList<Creature> participants,
+        ICombatState combatState)
     {
         if (side == CombatSide.Player) return;
         Console.WriteLine(Amount);
-        int triggerCount = Amount;
+        int triggerCount = 3;
         for (var i = 0; i < triggerCount; i++)
         {
-            await PowerCmd.Decrement(this);
-            Creature target = Owner.Player.RunState.Rng.CombatTargets.NextItem<Creature>(CombatState.HittableEnemies);
-            await CreatureCmd.Damage(new ThrowingPlayerChoiceContext(), target, new DamageVar(1, ValueProp.Unblockable | ValueProp.Unpowered), Owner);
+            // await PowerCmd.Decrement(this);
+            Creature target = Owner.Player.RunState.Rng.CombatTargets.NextItem(CombatState.HittableEnemies);
+            await CreatureCmd.Damage(new ThrowingPlayerChoiceContext(), target, new DamageVar(Amount, ValueProp.Unblockable | ValueProp.Unpowered), Owner);
         }
     }
 }

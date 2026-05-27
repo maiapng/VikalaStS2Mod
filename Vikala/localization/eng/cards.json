@@ -26,5 +26,7 @@
   "VIKALA-HOPEFUL_OUTLOOK.description": "At the start of your turn, add 1 [gold]Dream[/gold] into your [gold]Hand[/gold].",
   "VIKALA-HOPEFUL_OUTLOOK.title": "Hopeful Outlook",
   "VIKALA-MICE_MARCH.description": "",
-  "VIKALA-MICE_MARCH.title": "MiceMarch"
+  "VIKALA-MICE_MARCH.title": "MiceMarch",
+  "VIKALA-SURPRISE_GIFT.description": "When you draw this card, add 2 [gold]Dreams[/gold] into your hand and [gold]Exhaust[/gold]",
+  "VIKALA-SURPRISE_GIFT.title": "Surprise Gift"
 }
